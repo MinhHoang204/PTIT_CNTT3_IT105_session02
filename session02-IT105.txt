@@ -1,0 +1,204 @@
+﻿Bài 1:
+Nhóm Stakeholder
+	Vai trò cụ thể
+	     Mô tả / Trách nhiệm chính
+	1. Người dùng cuối
+	- Thủ thư 
+- Học viên / Sinh viên / Độc giả
+- Giảng viên
+	- Thủ thư: Quản lý sách, theo dõi mượn/trả, xử lý vi phạm.
+- Học viên/Sinh viên: Tìm kiếm và mượn sách, xem lịch sử mượn, gia hạn.
+- Giảng viên: Gợi ý tài liệu, theo dõi tình trạng mượn của sinh viên.
+	2. Sponsor
+	- Ban giám hiệu trường
+- Phòng tài chính
+	- Cấp kinh phí xây dựng hệ thống.
+- Đưa ra mục tiêu và yêu cầu tổng thể về hiệu quả, chi phí, thời gian triển khai.
+	3. Chuyên gia nghiệp vụ
+	- Trưởng phòng thư viện
+- Cán bộ quản lý học vụ
+	- Cung cấp hiểu biết nghiệp vụ: quy trình mượn – trả – đặt trước – xử phạt.
+- Đưa ra quy định, tiêu chuẩn và các tình huống nghiệp vụ đặc thù.
+	4. Bộ phận kĩ thuật
+	- Nhóm phát triển phần mềm
+- Quản trị hệ thống 
+- Kiểm thử viên 
+	- Phân tích, thiết kế, lập trình, triển khai và bảo trì hệ thống.
+- Đảm bảo an toàn dữ liệu, bảo mật, hiệu năng.
+- Kiểm thử và xử lý lỗi.
+	5. Bên thứ ba
+	- Nhà cung cấp phần mềm quản lý thư viện sẵn có
+- Dịch vụ lưu trữ đám mây 
+- Nhà cung cấp API 
+	- Cung cấp các module hoặc dịch vụ tích hợp (như tra cứu thông tin sách, mã ISBN, quản lý tài khoản).
+- Hỗ trợ lưu trữ, sao lưu, và bảo mật dữ liệu.
+	
+
+Bài 2:
+Phần mềm: Ứng dụng Ngân hàng Điện tử
+Yêu cầu chức năng:
+* Đăng nhập và xác thực người dùng
+* Chuyển khoản nội bộ và liên ngân hàng
+* Tra cứu lịch sử giao dịch
+Yêu cầu phi chức năng:
+* Bảo mật cao
+* Hiệu năng và tốc độ phản hồi
+* Tính khả dụng
+
+
+Bài 3:
+Hệ thống phần mềm: Ứng dụng Shopee
+1. Người dùng
+- Khách hàng (người mua): Duyệt sản phẩm, đặt hàng, thanh toán, theo dõi đơn.
+- Người bán (shop): Đăng sản phẩm, quản lý đơn, xử lý vận chuyển.
+- Nhân viên Shopee: Quản lý hệ thống, hỗ trợ khách hàng, xử lý tranh chấp.
+2. Phần cứng
+- Thiết bị người dùng: Điện thoại, máy tính bảng, PC có kết nối Internet.
+- Máy chủ (server): Hệ thống máy chủ lưu trữ dữ liệu, máy chủ web, máy chủ thanh toán, máy chủ AI đề xuất sản phẩm.
+3. Phần mềm
+- Ứng dụng Shopee: Chạy trên Android, iOS và website.
+- Phần mềm cơ sở: Hệ điều hành (Windows, Linux, Android, iOS).
+- Hệ quản trị cơ sở dữ liệu: MySQL, MongoDB, Redis...
+- Phần mềm trung gian: Hệ thống API kết nối với dịch vụ vận chuyển, thanh toán.
+4. Hệ thống bên ngoài
+- Cổng thanh toán: MoMo, ZaloPay, VNPay, Visa/MasterCard, ngân hàng nội địa.
+- Đơn vị vận chuyển: Shopee Express, GHTK, GHN, Viettel Post.
+- Cơ quan thuế: Quản lý hóa đơn điện tử và nghĩa vụ thuế của người bán.
+
+
+Bài 4:
+1. Giới thiệu: Trình bày tổng quan về hệ thống, mục tiêu, phạm vi, người dùng mục tiêu và các tài liệu tham chiếu.
+2. Mục đích: Nêu rõ lý do xây dựng hệ thống học trực tuyến và mục tiêu mà phần mềm cần đạt được.
+3. Phạm vi hệ thống: Mô tả các chức năng chính của hệ thống, lợi ích mang lại và giới hạn của phần mềm.
+4. Định nghĩa, thuật ngữ, viết tắt: Giải thích các thuật ngữ kỹ thuật, viết tắt hoặc khái niệm dùng trong tài liệu.
+5. Tổng quan hệ thống: Cung cấp cái nhìn khái quát về môi trường, ràng buộc, giả định, và các bên liên quan đến hệ thống.
+6. Môi trường hệ thống: Mô tả các yếu tố như người dùng, phần cứng, phần mềm, hệ thống bên ngoài, và quy trình nghiệp vụ liên quan.
+7. Yêu cầu chức năng: Liệt kê chi tiết các chức năng mà hệ thống cần thực hiện 
+8. Yêu cầu phi chức năng: Trình bày các yêu cầu về hiệu năng, bảo mật, khả năng mở rộng, khả năng sử dụng và độ tin cậy của hệ thống.
+Bài 5:
+
+
+Kĩ thuật
+	Ưu điểm
+	Hạn chế
+	Khi nào nên dùng
+	Tình huống ví dụ
+	Phỏng vấn
+	- Thu thập thông tin chi tiết, sâu sắc.
+- Có thể giải thích, làm rõ ngay các yêu cầu mơ hồ.
+	- Tốn thời gian.
+- Phụ thuộc vào khả năng giao tiếp của người phỏng vấn và người trả lời.
+	Khi cần hiểu rõ quy trình nghiệp vụ hoặc khai thác nhu cầu tiềm ẩn của người dùng.
+	Phỏng vấn giảng viên và sinh viên để hiểu cách họ muốn quản lý khóa học trong hệ thống học trực tuyến.
+	 Khảo sát 
+	- Thu thập dữ liệu nhanh từ nhiều người.
+- Dễ thống kê, định lượng.
+	- Câu hỏi thường khô cứng, thiếu chiều sâu.
+- Người trả lời có thể không trung thực hoặc hiểu sai câu hỏi.
+	Khi cần thu thập ý kiến số lượng lớn người dùng, đặc biệt giai đoạn đầu nghiên cứu.
+	Gửi khảo sát cho 500 học viên để biết họ thường dùng thiết bị nào khi học online
+	Quan sát
+	- Hiểu được cách người dùng thật sự thao tác, không chỉ cách họ mô tả.
+- Phát hiện các vấn đề mà người dùng không nhận ra.
+	- Tốn thời gian.
+- Người dùng có thể thay đổi hành vi khi bị quan sát.
+	Khi muốn hiểu rõ quy trình làm việc thực tế hoặc thao tác nghiệp vụ phức tạp.
+	Quan sát nhân viên nhập điểm hoặc quản lý hồ sơ học viên trong trung tâm để hiểu quy trình thủ công hiện tại.
+	 Phân tích tài liệu
+	- Cung cấp thông tin chính xác, có căn cứ.
+- Giúp hiểu cấu trúc nghiệp vụ và quy định hiện hành.
+	- Tài liệu có thể lỗi thời hoặc không phản ánh thực tế.
+- Thiếu góc nhìn người dùng.
+	Khi đã có quy trình, biểu mẫu, quy định hiện có và cần hiểu hệ thống hiện tại.
+	Phân tích sổ điểm, biểu mẫu đăng ký khóa học, quy định đào tạo của trung tâm ngoại ngữ để xác định yêu cầu hệ thống.
+	
+
+Bài 6:
+* Bảo mật & riêng tư: Phải mã hóa dữ liệu, xác thực 2 lớp, phân quyền chi tiết.
+* Hiệu năng: Cần thiết kế cơ sở dữ liệu tối ưu, caching, load balancing.
+* Tích hợp: Hỗ trợ API mở, định dạng dữ liệu chuẩn (HL7, JSON, XML).
+* Tính sẵn sàng và ổn định: Triển khai kiến trúc dự phòng (redundancy), sao lưu định kỳ.
+* Khả năng mở rộng: Hỗ trợ mô-đun hóa, thêm khoa/phòng hoặc chi nhánh dễ dàng.
+Bài 7:
+
+
+Stakeholder
+	Vai trò trong hệ thống
+	Mối quan tâm chính
+	Mức độ ưu tiên
+	Khách hàng
+	Người sử dụng dịch vụ để gửi hoặc nhận hàng.
+	- Giao hàng đúng thời gian và địa điểm.
+- Theo dõi trạng thái đơn hàng theo thời gian thực.
+- Thanh toán dễ dàng, an toàn.
+	Critical
+	Tài xế giao hàng
+	Người trực tiếp nhận đơn, vận chuyển và giao hàng.
+	- Nhận đơn nhanh, rõ thông tin.
+- Được định tuyến tối ưu, cập nhật trạng thái dễ dàng.
+- Thanh toán phí giao minh bạch
+	Critical
+	Quản trị viên hệ thống
+	Quản lý toàn bộ hệ thống, người dùng, dữ liệu, và vận hành.
+	- Giám sát hoạt động hệ thống ổn định.
+- Quản lý tài khoản, đơn hàng, và báo cáo.
+- Đảm bảo an ninh dữ liệu
+	Critical
+	Đối tác kinh doanh
+	Các cửa hàng, doanh nghiệp hợp tác sử dụng dịch vụ giao hàng.
+	- Tích hợp hệ thống đặt hàng với FastDelivery.
+- Theo dõi trạng thái giao hàng của đơn hàng khách.
+- Báo cáo doanh thu, tỷ lệ giao thành công.
+	Major
+	Bộ phận kỹ thuật
+	Phát triển, bảo trì và hỗ trợ hệ thống phần mềm.
+	- Hệ thống hoạt động ổn định, bảo mật, dễ mở rộng.
+- Tối ưu hiệu năng, giảm lỗi vận hành.
+	Major
+	Cơ quan quản lý nhà nước
+	Giám sát việc tuân thủ quy định vận tải, thuế và dữ liệu cá nhân.
+	- Bảo đảm tuân thủ pháp luật (bảo mật thông tin, an toàn giao thông, hóa đơn điện tử).
+	Major
+	
+
+Bài 8: 
+Yêu cầu chức năng:
+1. Đăng nhập và xác thực người dùng: Hệ thống cho phép sinh viên đăng nhập bằng tài khoản trường để truy cập chức năng mượn sách.
+2. Tìm kiếm và tra cứu sách: Người dùng có thể tìm sách theo tên, tác giả, thể loại hoặc mã ISBN.
+3. Đặt mượn sách trực tuyến: Cho phép người dùng gửi yêu cầu mượn sách nếu sách còn sẵn. Hệ thống ghi nhận thông tin mượn.
+4. Thông báo và quản lý trạng thái mượn: Hệ thống gửi email thông báo khi mượn thành công, sắp đến hạn trả, hoặc sách đã được đặt trước bởi người khác.
+Yêu cầu phi chức năng:
+1. Hiệu năng: Hệ thống phải trả kết quả tìm kiếm trong ≤ 2 giây để đảm bảo trải nghiệm tốt.
+2. Bảo mật: Thông tin người dùng và lịch sử mượn sách phải được bảo vệ, chỉ người dùng được phép truy cập tài khoản của mình.
+3. Tính sẵn sàng: Hệ thống cần hoạt động 24/7 để sinh viên có thể tra cứu và đặt mượn bất kỳ lúc nào.
+Bài 9:
+1. Giới thiệu 
+          - Mục đích: Trình bày mục tiêu, phạm vi và người dùng chính.
+- Phạm vi: Hệ thống cho phép khách hàng đặt món, thanh toán, và nhân viên quản lý đơn.
+- Thuật ngữ: Giải thích các từ viết tắt và khái niệm chính.
+2. Tổng quan hệ thống (Overall Description)
+- Người dùng: Khách hàng, nhân viên, quản lý.
+- Ràng buộc: Hoạt động trên web và di động; yêu cầu kết nối Internet.
+- Giả định: Người dùng có tài khoản hợp lệ.
+
+3. Yêu cầu chức năng (Functional Requirements)
+- Đăng nhập/đăng ký.
+- Duyệt và chọn món ăn.
+- Đặt và thanh toán đơn hàng.
+- Quản lý thực đơn, đơn hàng, báo cáo doanh thu.
+4. Yêu cầu phi chức năng (Non-Functional Requirements)
+- Hiệu năng: Phản hồi < 3 giây.
+- Bảo mật: Mã hóa thông tin thanh toán.
+- Khả dụng: Hoạt động 24/7.
+- Khả năng mở rộng: Hỗ trợ nhiều chi nhánh.
+5. Giao diện (User Interface)
+- Giao diện khách hàng: chọn món, xem giỏ hàng.
+- Giao diện nhân viên: xác nhận đơn, cập nhật trạng thái.
+- Giao diện quản lý: xem thống kê, doanh thu.
+6. Mô hình hệ thống (System Models)
+Sơ đồ use case, hoạt động, và kiến trúc tổng thể.
+7. Ràng buộc thiết kế (Design Constraints)
+- Công nghệ: Web/React, Backend/Node.js, CSDL/MySQL.
+- Tuân thủ quy định an toàn thực phẩm và thanh toán.
+8. Phụ lục (Appendices)
+Tài liệu tham khảo, ví dụ giao diện, biểu mẫu dữ liệu.
